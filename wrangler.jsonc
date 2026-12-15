@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "wei-xinyi-portfolio",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    {
+      "pattern": "portfolio.charon134340.uk",
+      "custom_domain": true
+    }
+  ]
+}
